@@ -2,7 +2,7 @@
 
 
 
-\## Hypothesis (written before any training)
+## Hypothesis (written before any training)
 
 1\. Fine-tuned ResNet-18 will beat the from-scratch CNN on phone photos by about
 
