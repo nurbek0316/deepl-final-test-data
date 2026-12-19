@@ -1,0 +1,13 @@
+model,aug,seed,T,ece_before,ece_after
+cnn,True,0,0.37,0.1369,0.0147
+cnn,True,1,0.36,0.1423,0.0142
+cnn,True,2,0.43,0.1575,0.0266
+resnet,True,0,0.1,0.0084,0.0
+resnet,True,1,0.1,0.0099,0.0002
+resnet,True,2,0.1,0.0079,0.0006
+cnn,False,0,0.43,0.0422,0.0105
+cnn,False,1,0.59,0.0288,0.008
+cnn,False,2,0.53,0.0415,0.0066
+resnet,False,0,0.1,0.0034,0.0
+resnet,False,1,0.26,0.0044,0.0019
+resnet,False,2,0.1,0.0074,0.0012

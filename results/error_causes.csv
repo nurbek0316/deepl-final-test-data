@@ -1,0 +1,17 @@
+filename,label,scene,person,cause
+0/IMG_3423.jpg,0,cafe,B,background
+0/IMG_3430.jpg,0,cafe,B,background
+1/IMG_1101.jpg,1,lamp_table,A,angle
+1/IMG_3449.jpg,1,cafe,B,light
+2/IMG_1117.jpg,2,lamp_table,A,angle
+2/IMG_3462.jpg,2,cafe,B,background
+3/IMG_1175.jpg,3,lamp_table,A,angle
+3/IMG_3481.jpg,3,cafe,B,look-alike
+3/IMG_3496.jpg,3,cafe,B,look-alike
+3/IMG_3501.jpg,3,cafe,B,look-alike
+3/IMG_3571.jpg,3,wood_floor,B,look-alike
+5/IMG_1160.jpg,5,lamp_table,A,look-alike
+6/IMG_0973.jpg,6,workshop,A,light
+6/IMG_0995.jpg,6,workshop,A,crop
+8/IMG_1196.jpg,8,lamp_table,A,angle
+9/IMG_1212.jpg,9,lamp_table,A,angle

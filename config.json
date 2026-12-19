@@ -1,0 +1,33 @@
+{
+  "image_size": 128,
+  "split": "GroupShuffleSplit by student, test_size 0.2, random_state 42",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "epochs": 60,
+  "batch_size": 32,
+  "optimizer": "AdamW",
+  "schedule": "cosine",
+  "lr": {
+    "cnn": 0.001,
+    "resnet": 0.0001
+  },
+  "loss": "cross-entropy",
+  "checkpoint": "best validation macro-F1",
+  "thresholds": {
+    "cnn_seed0_aug1": 0.5047,
+    "cnn_seed1_aug1": 0.4882,
+    "cnn_seed2_aug1": 0.47,
+    "resnet_seed0_aug1": 0.9702,
+    "resnet_seed1_aug1": 0.9742,
+    "resnet_seed2_aug1": 0.9725,
+    "cnn_seed0_aug0": 0.6824,
+    "cnn_seed1_aug0": 0.7853,
+    "cnn_seed2_aug0": 0.6923,
+    "resnet_seed0_aug0": 0.9946,
+    "resnet_seed1_aug0": 0.9858,
+    "resnet_seed2_aug0": 0.9889
+  }
+}

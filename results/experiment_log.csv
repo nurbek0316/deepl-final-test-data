@@ -1,0 +1,16 @@
+run,model,seed,lr,epochs,aug,best_epoch,val_f1,minutes,note
+cnn_seed0_lr0.001_aug1,cnn,0,0.001,20,True,17,0.8097,0.9,first cnn run
+resnet_seed0_lr0.0001_aug1,resnet,0,0.0001,20,True,10,1.0,1.0,first resnet run
+cnn_seed0_lr0.001_aug1_ep60_cos0,cnn,0,0.001,60,True,53,0.9626,2.9,longer training
+cnn_seed0_lr0.001_aug1_ep60_cos1,cnn,0,0.001,60,True,59,0.9696,3.0,longer + cosine lr
+cnn_seed1_lr0.001_aug1_ep60_cos1,cnn,1,0.001,60,True,58,0.9694,2.9,final
+cnn_seed2_lr0.001_aug1_ep60_cos1,cnn,2,0.001,60,True,45,0.9648,2.9,final
+resnet_seed0_lr0.0001_aug1_ep60_cos1,resnet,0,0.0001,60,True,13,1.0,3.1,final
+resnet_seed1_lr0.0001_aug1_ep60_cos1,resnet,1,0.0001,60,True,8,1.0,3.1,final
+resnet_seed2_lr0.0001_aug1_ep60_cos1,resnet,2,0.0001,60,True,14,1.0,3.0,final
+cnn_seed0_lr0.001_aug0_ep60_cos1,cnn,0,0.001,60,False,41,0.9883,2.3,ablation: no augmentation
+cnn_seed1_lr0.001_aug0_ep60_cos1,cnn,1,0.001,60,False,52,0.9883,2.3,ablation: no augmentation
+cnn_seed2_lr0.001_aug0_ep60_cos1,cnn,2,0.001,60,False,42,0.9859,2.3,ablation: no augmentation
+resnet_seed0_lr0.0001_aug0_ep60_cos1,resnet,0,0.0001,60,False,26,1.0,2.9,ablation: no augmentation
+resnet_seed1_lr0.0001_aug0_ep60_cos1,resnet,1,0.0001,60,False,10,0.9977,2.9,ablation: no augmentation
+resnet_seed2_lr0.0001_aug0_ep60_cos1,resnet,2,0.0001,60,False,33,1.0,2.9,ablation: no augmentation
